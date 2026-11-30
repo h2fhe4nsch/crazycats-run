@@ -18,3 +18,10 @@ h3 { margin: 18px 0 4px; font-size: 18px; }
 a { color: var(--accent); }
 .lang { color: var(--muted); font-size: 14px; text-transform: uppercase; letter-spacing: .06em; margin: 0 0 4px; }
 footer { color: var(--muted); font-size: 14px; text-align: center; }
+table { width: 100%; border-collapse: collapse; margin: 8px 0 4px; font-size: 15px; }
+th, td { text-align: left; vertical-align: top; padding: 7px 8px; border-bottom: 1px solid var(--line); }
+th { font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+section { overflow-x: auto; }
+ul { padding-left: 22px; }
+.worlds { display: grid; gap: 10px; margin: 8px 0; }
+.world { border: 2px solid var(--line); border-radius: 14px; padding: 10px 14px; font-size: 15px; line-height: 1.6; }
